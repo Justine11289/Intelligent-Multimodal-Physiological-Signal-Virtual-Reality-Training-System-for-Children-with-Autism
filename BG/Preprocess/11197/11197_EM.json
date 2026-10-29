@@ -1,0 +1,67 @@
+{
+    "PicoLeftRightEyeData": [
+        {
+            "Timestamp": "2023-12-02T16:39:02.9545510+08:00",
+            "LeftEyeOpenness": 0.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.6552964448928833,
+            "Eye_Y": 0.8200700283050537
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:03.1675480+08:00",
+            "LeftEyeOpenness": 0.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.6582527160644531,
+            "Eye_Y": 0.8210923373699188
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:03.8342240+08:00",
+            "LeftEyeOpenness": 0.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.6489522755146027,
+            "Eye_Y": 0.8205428719520569
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:03.8576050+08:00",
+            "LeftEyeOpenness": 0.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.6506312191486359,
+            "Eye_Y": 0.8212672472000122
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:04.3261670+08:00",
+            "LeftEyeOpenness": 0.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.6194545328617096,
+            "Eye_Y": 0.8221529424190521
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:04.3288900+08:00",
+            "LeftEyeOpenness": 0.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.6194545328617096,
+            "Eye_Y": 0.8221529424190521
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:04.9028300+08:00",
+            "LeftEyeOpenness": 0.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.6475790739059448,
+            "Eye_Y": 0.821779191493988
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:04.9053070+08:00",
+            "LeftEyeOpenness": 0.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.6475790739059448,
+            "Eye_Y": 0.821779191493988
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:05.6274380+08:00",
+            "LeftEyeOpenness": 0.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.6521812081336975,
+            "Eye_Y": 0.8204189538955688
+        }
+    ]
+}

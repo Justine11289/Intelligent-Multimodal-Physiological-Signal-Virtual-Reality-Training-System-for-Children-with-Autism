@@ -1,0 +1,5 @@
+Analysis_Type,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+AveragedModes,Social,HM,Power,FC3 Theta Power,Yaw std,-0.4962,0.0428,17
+AveragedModes,Social,HM,Power,Pz Delta Power,Roll range,-0.4864,0.0477,17
+AveragedModes,Social,HM,Power,Pz Delta Power,Roll std,-0.512,0.0356,17
+AveragedModes,Social,HM,Power,Oz Delta Power,Roll range,-0.513,0.0352,17

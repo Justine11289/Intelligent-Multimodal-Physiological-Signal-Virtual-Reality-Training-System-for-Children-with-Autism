@@ -1,0 +1,1607 @@
+{
+    "PicoLeftRightEyeData": [
+        {
+            "Timestamp": "2023-12-23T15:56:17.1554150+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5111643671989441,
+            "Eye_Y": 0.2653922587633133
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.1773340+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5096851289272308,
+            "Eye_Y": 0.2645592987537384
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.2006620+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5099208354949951,
+            "Eye_Y": 0.26268668472766876
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.2236770+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5095575600862503,
+            "Eye_Y": 0.262028768658638
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.2467080+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5094684958457947,
+            "Eye_Y": 0.26149918138980865
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.2517390+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5094684958457947,
+            "Eye_Y": 0.26149918138980865
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.2944530+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5096479654312134,
+            "Eye_Y": 0.2607778459787369
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.2989760+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5096479654312134,
+            "Eye_Y": 0.2607778459787369
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.3182370+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5098439455032349,
+            "Eye_Y": 0.261115700006485
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.3510560+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5110750496387482,
+            "Eye_Y": 0.2618359178304672
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.3764670+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5112495869398117,
+            "Eye_Y": 0.2621420919895172
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.3797150+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5112495869398117,
+            "Eye_Y": 0.2621420919895172
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.4130990+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5111394375562668,
+            "Eye_Y": 0.26227623224258423
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.4164660+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5111394375562668,
+            "Eye_Y": 0.26227623224258423
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.4774070+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5111522376537323,
+            "Eye_Y": 0.262047603726387
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.5006910+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5113182663917542,
+            "Eye_Y": 0.2623744457960129
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.5050270+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5113182663917542,
+            "Eye_Y": 0.2623744457960129
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.5075020+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5113182663917542,
+            "Eye_Y": 0.2623744457960129
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.5254800+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5111842453479767,
+            "Eye_Y": 0.26250407099723816
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.5635530+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5110228657722473,
+            "Eye_Y": 0.26276202499866486
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.5673040+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5110228657722473,
+            "Eye_Y": 0.26276202499866486
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.5936880+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5109510123729706,
+            "Eye_Y": 0.26296578347682953
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.5994120+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5109510123729706,
+            "Eye_Y": 0.26296578347682953
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.6341300+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5109359174966812,
+            "Eye_Y": 0.2630290538072586
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.6639850+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5108616948127747,
+            "Eye_Y": 0.26304540038108826
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.6665710+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5108616948127747,
+            "Eye_Y": 0.26304540038108826
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.6894230+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5104461014270782,
+            "Eye_Y": 0.2630605250597
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.7115370+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5102382153272629,
+            "Eye_Y": 0.26275333762168884
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.7133630+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5102382153272629,
+            "Eye_Y": 0.26275333762168884
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.7587130+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5154896080493927,
+            "Eye_Y": 0.2649594098329544
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.7614090+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5154896080493927,
+            "Eye_Y": 0.2649594098329544
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.7923940+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5159624814987183,
+            "Eye_Y": 0.26522645354270935
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.8136630+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5156118720769882,
+            "Eye_Y": 0.26415032148361206
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.8151790+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5156118720769882,
+            "Eye_Y": 0.26415032148361206
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.8358460+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5167092978954315,
+            "Eye_Y": 0.2640037387609482
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.8581360+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5167451053857803,
+            "Eye_Y": 0.26385466754436493
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.8800220+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5163242220878601,
+            "Eye_Y": 0.2639225423336029
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.9035690+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5165073275566101,
+            "Eye_Y": 0.26384222507476807
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.9430240+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5168852359056473,
+            "Eye_Y": 0.2638682872056961
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.9686070+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5168854296207428,
+            "Eye_Y": 0.2638177424669266
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.9710000+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5168854296207428,
+            "Eye_Y": 0.2638177424669266
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.9928360+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5168841332197189,
+            "Eye_Y": 0.26385411620140076
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:17.9965440+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5168841332197189,
+            "Eye_Y": 0.26385411620140076
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.0154760+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5172167718410492,
+            "Eye_Y": 0.26405173540115356
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.0383700+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.516493022441864,
+            "Eye_Y": 0.2637558877468109
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.0605630+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5165244936943054,
+            "Eye_Y": 0.2641107141971588
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.0953090+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5166898667812347,
+            "Eye_Y": 0.26411715149879456
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.1179480+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5167316496372223,
+            "Eye_Y": 0.26429426670074463
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.1197620+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5167316496372223,
+            "Eye_Y": 0.26429426670074463
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.1399570+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5167537331581116,
+            "Eye_Y": 0.2643231749534607
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.1614380+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5168249905109406,
+            "Eye_Y": 0.26445522904396057
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.1824690+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5168404877185822,
+            "Eye_Y": 0.26445871591567993
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.2050490+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.516829788684845,
+            "Eye_Y": 0.2644646018743515
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.2425120+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5173302888870239,
+            "Eye_Y": 0.2623298019170761
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.2653760+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5176486074924469,
+            "Eye_Y": 0.2638874650001526
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.2670210+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5176486074924469,
+            "Eye_Y": 0.2638874650001526
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.2885890+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5174979269504547,
+            "Eye_Y": 0.263834148645401
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.3112360+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.518045648932457,
+            "Eye_Y": 0.26340900361537933
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.3355550+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5182139575481415,
+            "Eye_Y": 0.2632429599761963
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.3384770+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5182139575481415,
+            "Eye_Y": 0.2632429599761963
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.3576570+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5185520797967911,
+            "Eye_Y": 0.2629632204771042
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.3939160+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5190486460924149,
+            "Eye_Y": 0.2625029683113098
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.4176630+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5193454027175903,
+            "Eye_Y": 0.26228028535842896
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.4192330+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5193454027175903,
+            "Eye_Y": 0.26228028535842896
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.4400840+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5202068388462067,
+            "Eye_Y": 0.2619299441576004
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.4625310+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5202815532684326,
+            "Eye_Y": 0.261832058429718
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.4855430+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5205631405115128,
+            "Eye_Y": 0.2615807205438614
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.5085380+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5210814327001572,
+            "Eye_Y": 0.2613072097301483
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.5365650+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5216225236654282,
+            "Eye_Y": 0.2607116848230362
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.5388210+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5216225236654282,
+            "Eye_Y": 0.2607116848230362
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.5594910+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5231536328792572,
+            "Eye_Y": 0.26054663956165314
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.5827770+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5232210457324982,
+            "Eye_Y": 0.261114165186882
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.6063740+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5231109261512756,
+            "Eye_Y": 0.26124535501003265
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.6352470+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5232323855161667,
+            "Eye_Y": 0.2608187049627304
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.6779640+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5235748738050461,
+            "Eye_Y": 0.2596552073955536
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.6801620+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5235748738050461,
+            "Eye_Y": 0.2596552073955536
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.6920110+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5237777531147003,
+            "Eye_Y": 0.25950466096401215
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.6937240+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5237777531147003,
+            "Eye_Y": 0.25950466096401215
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.7175910+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5241223722696304,
+            "Eye_Y": 0.2591668516397476
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.7453020+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5254025161266327,
+            "Eye_Y": 0.2573322355747223
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.7802240+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5265501141548157,
+            "Eye_Y": 0.25821739435195923
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.8230530+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5275063067674637,
+            "Eye_Y": 0.2584783136844635
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.8248320+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5275063067674637,
+            "Eye_Y": 0.2584783136844635
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.8462620+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5284572392702103,
+            "Eye_Y": 0.25750043988227844
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.8477190+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5284572392702103,
+            "Eye_Y": 0.25750043988227844
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.8697590+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5280073434114456,
+            "Eye_Y": 0.25751154124736786
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.8917920+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5279844850301743,
+            "Eye_Y": 0.25681325793266296
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.8935220+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5279844850301743,
+            "Eye_Y": 0.25681325793266296
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.9146330+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5287188738584518,
+            "Eye_Y": 0.25426967442035675
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.9378800+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5282804220914841,
+            "Eye_Y": 0.2542218714952469
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.9646900+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5348456501960754,
+            "Eye_Y": 0.2579052746295929
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:18.9685550+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5348456501960754,
+            "Eye_Y": 0.2579052746295929
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.0132840+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5570706725120544,
+            "Eye_Y": 0.2749364376068115
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.0365030+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5591974854469299,
+            "Eye_Y": 0.27450162172317505
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.0389510+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5591974854469299,
+            "Eye_Y": 0.27450162172317505
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.0703250+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5622111409902573,
+            "Eye_Y": 0.2772027999162674
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.1154790+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5785209983587265,
+            "Eye_Y": 0.29418160021305084
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.1179760+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5785209983587265,
+            "Eye_Y": 0.29418160021305084
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.1407300+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.580808624625206,
+            "Eye_Y": 0.30094268918037415
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.1422400+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.580808624625206,
+            "Eye_Y": 0.30094268918037415
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.1635360+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5817808359861374,
+            "Eye_Y": 0.30210432410240173
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.1864660+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5819088220596313,
+            "Eye_Y": 0.3049515187740326
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.2130990+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5823027789592743,
+            "Eye_Y": 0.30788400769233704
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.2367210+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5834973156452179,
+            "Eye_Y": 0.3093642294406891
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.2409040+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5834973156452179,
+            "Eye_Y": 0.3093642294406891
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.2719300+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5829242169857025,
+            "Eye_Y": 0.3106415867805481
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.2758180+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5829242169857025,
+            "Eye_Y": 0.3106415867805481
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.2949380+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5808774679899216,
+            "Eye_Y": 0.312684029340744
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.3238260+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5798196941614151,
+            "Eye_Y": 0.31426674127578735
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.3574830+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5795519351959229,
+            "Eye_Y": 0.3154764473438263
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.3806550+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.577883705496788,
+            "Eye_Y": 0.3164631277322769
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.3856580+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.577883705496788,
+            "Eye_Y": 0.3164631277322769
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.4128390+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5770858079195023,
+            "Eye_Y": 0.31833434104919434
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.4465460+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5769890695810318,
+            "Eye_Y": 0.31815896928310394
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.4487350+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5769890695810318,
+            "Eye_Y": 0.31815896928310394
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.4794360+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5725193917751312,
+            "Eye_Y": 0.3199111223220825
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.4848620+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5725193917751312,
+            "Eye_Y": 0.3199111223220825
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.5024140+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5689948946237564,
+            "Eye_Y": 0.32161611318588257
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.5248390+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5678978562355042,
+            "Eye_Y": 0.3195107877254486
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.5580940+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5633664727210999,
+            "Eye_Y": 0.3183589279651642
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.5613660+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5633664727210999,
+            "Eye_Y": 0.3183589279651642
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.8359940+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49251851439476013,
+            "Eye_Y": 0.28823697566986084
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.8390750+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49251851439476013,
+            "Eye_Y": 0.28823697566986084
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.8583890+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49431172013282776,
+            "Eye_Y": 0.2701110243797302
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.8631850+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49431172013282776,
+            "Eye_Y": 0.2701110243797302
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.8917630+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4937990605831146,
+            "Eye_Y": 0.26910457015037537
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.8960020+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4937990605831146,
+            "Eye_Y": 0.26910457015037537
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.9237970+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4934983551502228,
+            "Eye_Y": 0.2703508734703064
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.9748990+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4919850826263428,
+            "Eye_Y": 0.27645358443260193
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:19.9766580+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4919850826263428,
+            "Eye_Y": 0.27645358443260193
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.0015450+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.48963862657546997,
+            "Eye_Y": 0.2798837274312973
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.0113030+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.48963862657546997,
+            "Eye_Y": 0.2798837274312973
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.0350120+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.48977361619472504,
+            "Eye_Y": 0.27774055302143097
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.0378770+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.48977361619472504,
+            "Eye_Y": 0.27774055302143097
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.0571690+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49027368426322937,
+            "Eye_Y": 0.27520617842674255
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.0871730+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4898194372653961,
+            "Eye_Y": 0.27460117638111115
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.1108500+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.491521492600441,
+            "Eye_Y": 0.2744871824979782
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.1187250+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.491521492600441,
+            "Eye_Y": 0.2744871824979782
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.1596410+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4932984411716461,
+            "Eye_Y": 0.27325381338596344
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.1896550+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4943203330039978,
+            "Eye_Y": 0.2729184478521347
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.1933100+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4943203330039978,
+            "Eye_Y": 0.2729184478521347
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.2129860+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4956400394439697,
+            "Eye_Y": 0.27241840958595276
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.2169160+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4956400394439697,
+            "Eye_Y": 0.27241840958595276
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.2370830+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4984142482280731,
+            "Eye_Y": 0.27292828261852264
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.2579490+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5082058310508728,
+            "Eye_Y": 0.28412550687789917
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.2820700+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5224055349826813,
+            "Eye_Y": 0.2951489984989166
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.3137020+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5256644487380981,
+            "Eye_Y": 0.29504790902137756
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.3454210+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5275848656892776,
+            "Eye_Y": 0.2933109700679779
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.3470890+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5275848656892776,
+            "Eye_Y": 0.2933109700679779
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.3486440+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5275848656892776,
+            "Eye_Y": 0.2933109700679779
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.4093630+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5295493602752686,
+            "Eye_Y": 0.2915899455547333
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.4111050+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5295493602752686,
+            "Eye_Y": 0.2915899455547333
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.4342730+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5317033976316452,
+            "Eye_Y": 0.2925124317407608
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.4366410+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5317033976316452,
+            "Eye_Y": 0.2925124317407608
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.4862140+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5336378812789917,
+            "Eye_Y": 0.29295989871025085
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.5014590+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5353921353816986,
+            "Eye_Y": 0.2919134646654129
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.5032530+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5353921353816986,
+            "Eye_Y": 0.2919134646654129
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.5244530+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5353479534387589,
+            "Eye_Y": 0.292459100484848
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.5549110+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5355320870876312,
+            "Eye_Y": 0.2916368544101715
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.5799370+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.537420004606247,
+            "Eye_Y": 0.29134921729564667
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.5817330+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.537420004606247,
+            "Eye_Y": 0.29134921729564667
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.6295630+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5393086671829224,
+            "Eye_Y": 0.2895309627056122
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.6461350+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5400320738554001,
+            "Eye_Y": 0.2905706465244293
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.6479640+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5400320738554001,
+            "Eye_Y": 0.2905706465244293
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.6690900+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5411872267723083,
+            "Eye_Y": 0.2880716472864151
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.7013180+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5447893440723419,
+            "Eye_Y": 0.2903831899166107
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.7247110+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5468941628932953,
+            "Eye_Y": 0.29156801104545593
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.7266090+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5468941628932953,
+            "Eye_Y": 0.29156801104545593
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.7476680+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5518810749053955,
+            "Eye_Y": 0.2925106883049011
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.7855220+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5546940416097641,
+            "Eye_Y": 0.29584209620952606
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.8129940+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5616431832313538,
+            "Eye_Y": 0.29708343744277954
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.8146110+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5616431832313538,
+            "Eye_Y": 0.29708343744277954
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.8352770+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5611367225646973,
+            "Eye_Y": 0.3176686316728592
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:20.8372600+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5611367225646973,
+            "Eye_Y": 0.3176686316728592
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.1016620+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5486290007829666,
+            "Eye_Y": 0.28076502680778503
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.1036170+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5486290007829666,
+            "Eye_Y": 0.28076502680778503
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.1060750+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5486290007829666,
+            "Eye_Y": 0.28076502680778503
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.1261160+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5512915849685669,
+            "Eye_Y": 0.2801613509654999
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.1499960+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5505483597517014,
+            "Eye_Y": 0.2812865078449249
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.1726760+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5524377226829529,
+            "Eye_Y": 0.28402477502822876
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.1958740+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5540546178817749,
+            "Eye_Y": 0.2842343896627426
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.1978080+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5540546178817749,
+            "Eye_Y": 0.2842343896627426
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.2260050+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5550429821014404,
+            "Eye_Y": 0.2872057557106018
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.2284560+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5550429821014404,
+            "Eye_Y": 0.2872057557106018
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.2796380+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5552966296672821,
+            "Eye_Y": 0.2886362224817276
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.3131050+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5557257235050201,
+            "Eye_Y": 0.28872521221637726
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.3164700+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5557257235050201,
+            "Eye_Y": 0.28872521221637726
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.3370580+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5551838576793671,
+            "Eye_Y": 0.28849297761917114
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.3393820+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5551838576793671,
+            "Eye_Y": 0.28849297761917114
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.3701870+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5548385977745056,
+            "Eye_Y": 0.28871244192123413
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.3730410+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5548385977745056,
+            "Eye_Y": 0.28871244192123413
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.3936830+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5521139353513718,
+            "Eye_Y": 0.2877931296825409
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.4227880+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5527099221944809,
+            "Eye_Y": 0.2886064350605011
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.4575550+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5506899952888489,
+            "Eye_Y": 0.2860446870326996
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.4811330+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5354874432086945,
+            "Eye_Y": 0.2855947017669678
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.4843030+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5354874432086945,
+            "Eye_Y": 0.2855947017669678
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.5140440+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5027282685041428,
+            "Eye_Y": 0.27741973102092743
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.5160370+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5027282685041428,
+            "Eye_Y": 0.27741973102092743
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.5374590+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.500098317861557,
+            "Eye_Y": 0.27959491312503815
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.5680590+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.497113972902298,
+            "Eye_Y": 0.28336451947689056
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.6022890+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49474045634269714,
+            "Eye_Y": 0.28531457483768463
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.6260790+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49273285269737244,
+            "Eye_Y": 0.2873591482639313
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.6284150+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49273285269737244,
+            "Eye_Y": 0.2873591482639313
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.6578230+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49280621111392975,
+            "Eye_Y": 0.28767529129981995
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.6594500+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.49280621111392975,
+            "Eye_Y": 0.28767529129981995
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.6808650+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.4910410940647125,
+            "Eye_Y": 0.2892100065946579
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.7124270+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.48872777819633484,
+            "Eye_Y": 0.2891045808792114
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.7363000+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5031835585832596,
+            "Eye_Y": 0.29227498173713684
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.7383990+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5031835585832596,
+            "Eye_Y": 0.29227498173713684
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.7592670+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5305436253547668,
+            "Eye_Y": 0.2990872859954834
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.7959830+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5290226936340332,
+            "Eye_Y": 0.30224981904029846
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.8184970+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5246599316596985,
+            "Eye_Y": 0.30118194222450256
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.8200000+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5246599316596985,
+            "Eye_Y": 0.30118194222450256
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.8401180+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5206901431083679,
+            "Eye_Y": 0.3018915206193924
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.8619370+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5203695744276047,
+            "Eye_Y": 0.3025677502155304
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.8839960+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5197135359048843,
+            "Eye_Y": 0.3021513819694519
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.9058320+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.518123984336853,
+            "Eye_Y": 0.3028119206428528
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.9445970+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5166435986757278,
+            "Eye_Y": 0.30229106545448303
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.9681010+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5143299400806427,
+            "Eye_Y": 0.3010778874158859
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.9701890+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5143299400806427,
+            "Eye_Y": 0.3010778874158859
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:21.9929410+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5118937492370605,
+            "Eye_Y": 0.2975051701068878
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:22.0132830+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5124588906764984,
+            "Eye_Y": 0.2961588352918625
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:22.0150040+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5124588906764984,
+            "Eye_Y": 0.2961588352918625
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:22.0363330+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.511725515127182,
+            "Eye_Y": 0.2960531562566757
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:22.0587370+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5108578503131866,
+            "Eye_Y": 0.2966093122959137
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:22.0960330+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5106464922428131,
+            "Eye_Y": 0.2967549115419388
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:22.1181850+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5108043253421783,
+            "Eye_Y": 0.29738423228263855
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:22.1200380+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5108043253421783,
+            "Eye_Y": 0.29738423228263855
+        },
+        {
+            "Timestamp": "2023-12-23T15:56:22.1399460+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 1.0,
+            "Eye_X": 0.5100021362304688,
+            "Eye_Y": 0.2998121976852417
+        }
+    ]
+}

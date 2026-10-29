@@ -1,0 +1,928 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2025-05-14T14:09:11.2652010+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.2886440+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.2894430+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.3113720+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.3350650+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.3592010+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.3811410+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.4046440+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.4071040+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.4326710+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.4535410+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.4787000+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.5021600+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.5309100+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:11.8989010+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.5, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.1088080+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.1787570+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.5, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.2249220+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.5, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.2491190+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.2502880+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.3473480+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.3702560+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.3713010+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.3933870+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.4170520+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.4394920+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.4856330+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.4869960+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.5100130+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.5333000+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.5578100+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.5810230+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.6043940+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.6274700+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.7596840+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.7604250+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.7730580+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.7738400+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.7747150+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.7757000+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.7765960+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.7774130+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.7961620+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.8263660+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.8612240+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.8619960+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.8875290+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.8886050+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.9212210+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.9447830+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.9684050+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.9691740+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:12.9920720+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:13.8166740+08:00",
+            "DataID": "17008",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 4.1)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:13.8850220+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.5, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:13.8859010+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.5, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:13.9591270+08:00",
+            "DataID": "17008",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 4.0)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.0065100+08:00",
+            "DataID": "17008",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 4.0)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.0993300+08:00",
+            "DataID": "17008",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.9)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.1217000+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.5, 3.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.1903200+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.6, 3.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.2150250+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.5, 3.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.3051630+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.3)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.3058260+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.3)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.3501240+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.5)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.3723170+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.3938800+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.4)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.4171530+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.5)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.4378910+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.4600610+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.4)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.4839140+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.5)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.5040590+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.4)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.5050820+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.4)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.5263100+08:00",
+            "DataID": "17008",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.4, 0.7, 3.5)",
+            "FocusNormal": "(0.0, 1.0, 0.1)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.5720960+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.4, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.5953280+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.2, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.6198500+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.3, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.6428740+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.2, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.6660810+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.3, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.6670500+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.3, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.6884820+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.2, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.7113150+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.7339440+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.7562770+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.7784880+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.8013530+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.8244550+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.8494100+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.8725010+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.8732390+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.8977050+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:14.9217620+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.2570790+08:00",
+            "DataID": "17008",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.3, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.2882040+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.7, 1.2, 1.5)",
+            "FocusNormal": "(0.3, -0.2, 0.9)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.2895800+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.7, 1.2, 1.5)",
+            "FocusNormal": "(0.3, -0.2, 0.9)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.3075120+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.3, -0.2, 0.9)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.3318970+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.0, 1.2, 1.6)",
+            "FocusNormal": "(0.3, -0.2, 0.9)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.3545330+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.3, -0.2, 0.9)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.3779410+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.3, -0.2, 0.9)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.4018550+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.3, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.4245480+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.3, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.4480040+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.2, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.4724980+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.2, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.4731970+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.2, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.4965620+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.2, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.5193760+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.2, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.5432380+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.2, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.5664120+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.2, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.5883100+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.2, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.5892210+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.2, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.6112670+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.1, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.6343740+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.1, 1.5)",
+            "FocusNormal": "(0.1, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.6565150+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.1, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.6802320+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.1, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.7038120+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.1, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.7287250+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.1, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.7294130+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.1, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.7531570+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.1, -0.2, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.7775360+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.2, 1.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.8017830+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.0, 1.2, 1.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.8251270+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.1, 1.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.8483220+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.0, 1.2, 1.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.8717270+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.0, 1.1, 1.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.8724710+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.0, 1.1, 1.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.8947010+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.0, 1.1, 1.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.9186840+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.1, 1.1, 1.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.9410230+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.1, 1.1, 1.5)",
+            "FocusNormal": "(-0.1, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.9635640+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.2, 1.1, 1.5)",
+            "FocusNormal": "(-0.1, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:15.9864410+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.2, 1.1, 1.5)",
+            "FocusNormal": "(-0.1, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:16.0092240+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.2, 1.1, 1.5)",
+            "FocusNormal": "(-0.1, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:16.0103000+08:00",
+            "DataID": "17008",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-1.2, 1.1, 1.5)",
+            "FocusNormal": "(-0.1, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2025-05-14T14:09:16.0560420+08:00",
+            "DataID": "17008",
+            "FocusName": "TruckTime",
+            "FocusPoint": "(-1.6, 1.0, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        }
+    ]
+}

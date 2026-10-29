@@ -1,0 +1,10 @@
+Analysis_Type,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+AveragedModes,Monetary,EM,Power,FC3 Delta Power,X std,-0.4592,0.0209,25
+AveragedModes,Monetary,EM,Power,FC3 Beta Power,X std,-0.4155,0.0388,25
+AveragedModes,Monetary,EM,Power,FC3 Gamma Power,X std,-0.4234,0.0349,25
+AveragedModes,Monetary,EM,Power,FCz Delta Power,X std,-0.5415,0.0052,25
+AveragedModes,Monetary,EM,Power,Pz Delta Power,X std,-0.4022,0.0462,25
+AveragedModes,Monetary,EM,Power,Pz Theta Power,X std,-0.4375,0.0288,25
+AveragedModes,Monetary,EM,Power,Pz Alpha Power,X std,-0.4038,0.0453,25
+AveragedModes,Monetary,EM,Power,Pz Beta Power,X std,-0.4125,0.0404,25
+AveragedModes,Monetary,EM,Power,Pz Gamma Power,X std,-0.4299,0.032,25

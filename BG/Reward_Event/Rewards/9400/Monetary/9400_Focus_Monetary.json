@@ -1,0 +1,53 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2023-06-10T11:24:30.3546980+08:00",
+            "DataID": "9400",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.7)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2023-06-10T11:24:31.2187090+08:00",
+            "DataID": "9400",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.8, 1.2, 1.5)",
+            "FocusNormal": "(0.8, -0.2, 0.5)"
+        },
+        {
+            "Timestamp": "2023-06-10T11:24:31.2205940+08:00",
+            "DataID": "9400",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.8, 1.2, 1.5)",
+            "FocusNormal": "(0.8, -0.2, 0.5)"
+        },
+        {
+            "Timestamp": "2023-06-10T11:24:31.2477150+08:00",
+            "DataID": "9400",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.8, 1.4, 1.6)",
+            "FocusNormal": "(0.8, -0.2, 0.6)"
+        },
+        {
+            "Timestamp": "2023-06-10T11:24:31.2514140+08:00",
+            "DataID": "9400",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.8, 1.4, 1.6)",
+            "FocusNormal": "(0.8, -0.2, 0.6)"
+        },
+        {
+            "Timestamp": "2023-06-10T11:24:31.5797430+08:00",
+            "DataID": "9400",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.1, 1.5)",
+            "FocusNormal": "(0.8, -0.2, 0.6)"
+        },
+        {
+            "Timestamp": "2023-06-10T11:24:31.5836460+08:00",
+            "DataID": "9400",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.9, 1.1, 1.5)",
+            "FocusNormal": "(0.8, -0.2, 0.6)"
+        }
+    ]
+}

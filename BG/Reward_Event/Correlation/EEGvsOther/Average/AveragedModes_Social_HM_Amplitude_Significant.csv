@@ -1,0 +1,5 @@
+Analysis_Type,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+AveragedModes,Social,HM,Amplitude,Pz Max Amplitude,Pos Y range,0.6878,0.0023,17
+AveragedModes,Social,HM,Amplitude,Pz Max Amplitude,Pos Y std,0.6925,0.0021,17
+AveragedModes,Social,HM,Amplitude,Oz Min Amplitude,Roll range,-0.551,0.0219,17
+AveragedModes,Social,HM,Amplitude,Oz Min Amplitude,Roll std,-0.4829,0.0496,17

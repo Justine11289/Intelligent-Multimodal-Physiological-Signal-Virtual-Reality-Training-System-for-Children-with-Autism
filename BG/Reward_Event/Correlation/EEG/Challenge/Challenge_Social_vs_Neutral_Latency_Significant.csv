@@ -1,0 +1,7 @@
+Level,Comparison,Category,Feature_X (X: Neutral),Feature_Y (Y: Social),r_value,p_value,N
+Challenge,Social_vs_Neutral,Latency,Pz Min Latency,FC3 Min Latency,-0.4824,0.017,24
+Challenge,Social_vs_Neutral,Latency,FCz Min Latency,FCz Max Latency,0.4552,0.0254,24
+Challenge,Social_vs_Neutral,Latency,FCz Max Latency,Pz Min Latency,0.4118,0.0456,24
+Challenge,Social_vs_Neutral,Latency,FC3 Min Latency,Oz Max Latency,-0.4072,0.0483,24
+Challenge,Social_vs_Neutral,Latency,Oz Max Latency,Oz Max Latency,-0.454,0.0258,24
+Challenge,Social_vs_Neutral,Latency,FCz Min Latency,Oz Min Latency,-0.4284,0.0367,24

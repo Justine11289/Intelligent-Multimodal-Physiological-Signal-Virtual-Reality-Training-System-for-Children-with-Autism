@@ -1,0 +1,46 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2024-03-16T10:22:03.0080890+08:00",
+            "DataID": "11679",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.4, 0.8, 1.2)",
+            "FocusNormal": "(-0.2, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-03-16T10:22:03.0546370+08:00",
+            "DataID": "11679",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.1, 0.8, 1.1)",
+            "FocusNormal": "(0.9, -0.2, 0.2)"
+        },
+        {
+            "Timestamp": "2024-03-16T10:22:03.0774140+08:00",
+            "DataID": "11679",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(0.0, 0.9, 1.0)",
+            "FocusNormal": "(0.9, -0.2, 0.3)"
+        },
+        {
+            "Timestamp": "2024-03-16T10:22:03.1070910+08:00",
+            "DataID": "11679",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(0.0, 1.1, 1.0)",
+            "FocusNormal": "(0.9, -0.2, 0.3)"
+        },
+        {
+            "Timestamp": "2024-03-16T10:22:03.1325810+08:00",
+            "DataID": "11679",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(0.0, 0.9, 1.1)",
+            "FocusNormal": "(0.9, -0.2, 0.4)"
+        },
+        {
+            "Timestamp": "2024-03-16T10:22:03.1349950+08:00",
+            "DataID": "11679",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(0.0, 0.9, 1.1)",
+            "FocusNormal": "(0.9, -0.2, 0.4)"
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Challenge,Wanting,EM,Power,FCz Delta Power,X std,-0.3791,0.0426,29
+IndividualMode,Challenge,Wanting,EM,Power,FCz Theta Power,X std,-0.5605,0.0016,29
+IndividualMode,Challenge,Wanting,EM,Power,FCz Alpha Power,X std,-0.5613,0.0015,29
+IndividualMode,Challenge,Wanting,EM,Power,FCz Beta Power,X std,-0.5456,0.0022,29
+IndividualMode,Challenge,Wanting,EM,Power,FCz Gamma Power,X std,-0.5443,0.0023,29

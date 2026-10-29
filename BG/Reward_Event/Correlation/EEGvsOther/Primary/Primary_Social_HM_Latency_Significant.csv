@@ -1,0 +1,17 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Primary,Social,HM,Latency,FCz Max Latency,Roll range,0.5823,0.0023,25
+IndividualMode,Primary,Social,HM,Latency,FCz Max Latency,Roll std,0.6271,0.0008,25
+IndividualMode,Primary,Social,HM,Latency,FCz Max Latency,Pos X range,0.4254,0.034,25
+IndividualMode,Primary,Social,HM,Latency,FCz Max Latency,Pos Z range,0.4905,0.0128,25
+IndividualMode,Primary,Social,HM,Latency,FCz Max Latency,Pos Z std,0.5176,0.0081,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Roll range,0.4277,0.033,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Roll std,0.5048,0.0101,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Pitch range,0.4824,0.0146,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Pitch std,0.4616,0.0202,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Yaw range,0.4816,0.0148,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Yaw std,0.46,0.0207,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Pos X range,0.4634,0.0197,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Pos X std,0.419,0.0371,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Pos Y range,0.4598,0.0208,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Pos Y std,0.4276,0.033,25
+IndividualMode,Primary,Social,HM,Latency,Pz Min Latency,Pos Z std,0.4074,0.0432,25

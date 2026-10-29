@@ -1,0 +1,7 @@
+Analysis_Type,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+AveragedModes,Monetary,EM,Amplitude,FC3 Max Amplitude,Max Length,0.5323,0.0062,25
+AveragedModes,Monetary,EM,Amplitude,FC3 Min Amplitude,Y mean,-0.4286,0.0325,25
+AveragedModes,Monetary,EM,Amplitude,FCz Min Amplitude,Y mean,-0.4341,0.0302,25
+AveragedModes,Monetary,EM,Amplitude,Pz Max Amplitude,Max Length,0.4245,0.0344,25
+AveragedModes,Monetary,EM,Amplitude,Pz Min Amplitude,Y mean,-0.4551,0.0223,25
+AveragedModes,Monetary,EM,Amplitude,Oz Max Amplitude,Max Length,0.4706,0.0176,25

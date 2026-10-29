@@ -1,0 +1,5 @@
+Level,Comparison,Category,Feature_X (X: Neutral),Feature_Y (Y: Social),r_value,p_value,N
+Primary,Social_vs_Neutral,Latency,Oz Min Latency,FCz Min Latency,-0.4293,0.0323,25
+Primary,Social_vs_Neutral,Latency,FC3 Min Latency,Pz Min Latency,-0.4691,0.018,25
+Primary,Social_vs_Neutral,Latency,Pz Min Latency,Pz Min Latency,-0.5158,0.0083,25
+Primary,Social_vs_Neutral,Latency,Oz Min Latency,Pz Min Latency,-0.4095,0.042,25

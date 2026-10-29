@@ -1,0 +1,410 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2024-03-09T11:00:38.5740760+08:00",
+            "DataID": "11688",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.6, 2.2, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.5968670+08:00",
+            "DataID": "11688",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.4, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.6191420+08:00",
+            "DataID": "11688",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.6, 1.3, 1.3)",
+            "FocusNormal": "(0.8, -0.2, 0.5)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.6415810+08:00",
+            "DataID": "11688",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.8, 1.3, 1.5)",
+            "FocusNormal": "(0.8, -0.2, 0.5)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.6428570+08:00",
+            "DataID": "11688",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.8, 1.3, 1.5)",
+            "FocusNormal": "(0.8, -0.2, 0.5)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.6642070+08:00",
+            "DataID": "11688",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.8, 1.3, 1.6)",
+            "FocusNormal": "(0.8, -0.2, 0.6)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.7081380+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.1, 0.9, 4.3)",
+            "FocusNormal": "(0.6, 0.8, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.7977700+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.9, 4.4)",
+            "FocusNormal": "(0.6, 0.7, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.8672860+08:00",
+            "DataID": "11688",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.2, 2.3, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.8910550+08:00",
+            "DataID": "11688",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.2, 2.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:38.9157470+08:00",
+            "DataID": "11688",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.3, 2.5, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.0641140+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.7, 0.6, -0.4)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.0879950+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.6, 0.6, -0.5)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.5466390+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.7, 0.6, -0.4)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.5490810+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.7, 0.6, -0.4)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.5763630+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.7, 0.6, -0.3)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.6013840+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.8, 0.6, -0.3)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.6031490+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.8, 0.6, -0.3)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.6262640+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.6539880+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.6777360+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.7015080+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.7033420+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.7242310+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.3)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.7478410+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.7706420+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.7938770+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.8211030+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.8461790+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.8491650+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.8701780+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.8937210+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.9218310+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.9465030+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.9486230+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.9706880+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, -0.2)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:39.9997360+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.6, 0.0)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.0241490+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.0257160+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.0500020+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.0727690+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.1000490+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.1235790+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.1250130+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.8, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.1498330+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.1728000+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.1999320+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.2236410+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.2258040+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.2481230+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.2714880+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.2951710+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.3222460+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.3484420+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.3505780+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.3719600+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.3944120+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        },
+        {
+            "Timestamp": "2024-03-09T11:00:40.4222750+08:00",
+            "DataID": "11688",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.8, 4.4)",
+            "FocusNormal": "(0.9, 0.5, 0.1)"
+        }
+    ]
+}

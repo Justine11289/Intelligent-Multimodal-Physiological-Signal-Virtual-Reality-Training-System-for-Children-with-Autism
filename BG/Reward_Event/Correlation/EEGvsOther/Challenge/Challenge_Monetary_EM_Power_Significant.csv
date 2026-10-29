@@ -1,0 +1,8 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Challenge,Monetary,EM,Power,FCz Delta Power,X std,-0.4498,0.0143,29
+IndividualMode,Challenge,Monetary,EM,Power,FCz Theta Power,X std,-0.4098,0.0273,29
+IndividualMode,Challenge,Monetary,EM,Power,FCz Alpha Power,X std,-0.391,0.0359,29
+IndividualMode,Challenge,Monetary,EM,Power,FCz Beta Power,X std,-0.3933,0.0348,29
+IndividualMode,Challenge,Monetary,EM,Power,FCz Gamma Power,X std,-0.3746,0.0453,29
+IndividualMode,Challenge,Monetary,EM,Power,Pz Delta Power,X std,-0.4305,0.0197,29
+IndividualMode,Challenge,Monetary,EM,Power,Pz Delta Power,Max Length,-0.3953,0.0338,29

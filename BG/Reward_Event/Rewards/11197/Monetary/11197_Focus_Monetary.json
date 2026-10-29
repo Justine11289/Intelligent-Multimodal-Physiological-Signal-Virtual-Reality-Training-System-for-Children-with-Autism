@@ -1,0 +1,32 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2023-12-02T16:39:03.8362020+08:00",
+            "DataID": "11197",
+            "FocusName": "MiddleTable",
+            "FocusPoint": "(2.5, 0.3, 2.4)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:04.9043980+08:00",
+            "DataID": "11197",
+            "FocusName": "Question(Clone)(Clone)",
+            "FocusPoint": "(1.8, 0.6, 4.0)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:04.9059290+08:00",
+            "DataID": "11197",
+            "FocusName": "Question(Clone)(Clone)",
+            "FocusPoint": "(1.8, 0.6, 4.0)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-12-02T16:39:05.6286890+08:00",
+            "DataID": "11197",
+            "FocusName": "Question(Clone)(Clone)",
+            "FocusPoint": "(1.9, 0.6, 4.0)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        }
+    ]
+}

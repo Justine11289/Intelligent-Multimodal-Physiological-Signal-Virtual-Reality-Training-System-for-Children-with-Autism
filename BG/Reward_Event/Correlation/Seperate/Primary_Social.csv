@@ -1,0 +1,201 @@
+Modality,Feature_1,Feature_2,r_value,p_value,Sample_Size_N
+EEG,Oz Alpha Power,Oz Gamma Power,0.9982,0.0,25
+EEG,FCz Alpha Power,FCz Gamma Power,0.9979,0.0,25
+EEG,Oz Theta Power,Oz Gamma Power,0.9976,0.0,25
+EEG,Oz Theta Power,Oz Alpha Power,0.9974,0.0,25
+EEG,FCz Theta Power,FCz Alpha Power,0.9973,0.0,25
+EEG,Pz Theta Power,Pz Gamma Power,0.9963,0.0,25
+EEG,FCz Theta Power,FCz Gamma Power,0.9952,0.0,25
+EEG,FC3 Alpha Power,FC3 Gamma Power,0.995,0.0,25
+EEG,FCz Beta Power,FCz Gamma Power,0.991,0.0,25
+EEG,Oz Beta Power,Oz Gamma Power,0.9908,0.0,25
+EEG,Pz Theta Power,Pz Alpha Power,0.9893,0.0,25
+EEG,FCz Alpha Power,FCz Beta Power,0.9882,0.0,25
+EEG,Pz Theta Power,Pz Beta Power,0.9881,0.0,25
+EEG,FC3 Alpha Power,FC3 Beta Power,0.988,0.0,25
+EEG,Oz Alpha Power,Oz Beta Power,0.9879,0.0,25
+EEG,Pz Beta Power,Pz Gamma Power,0.9865,0.0,25
+EEG,Pz Alpha Power,Pz Gamma Power,0.9856,0.0,25
+EEG,Pz Alpha Power,Pz Beta Power,0.9841,0.0,25
+EEG,Oz Theta Power,Oz Beta Power,0.9839,0.0,25
+EEG,FC3 Theta Power,FC3 Alpha Power,0.9838,0.0,25
+EEG,FC3 Beta Power,FC3 Gamma Power,0.9813,0.0,25
+EEG,FC3 Theta Power,FC3 Gamma Power,0.9811,0.0,25
+EEG,FC3 Theta Power,FC3 Beta Power,0.9789,0.0,25
+EEG,FCz Theta Power,FCz Beta Power,0.9788,0.0,25
+HM,Pitch range,Pitch std,0.9771,0.0,31
+HM,Yaw range,Yaw std,0.9738,0.0,31
+HM,Roll range,Roll std,0.9674,0.0,31
+HM,Pos Y range,Pos Y std,0.9366,0.0,31
+HM,Pos X range,Pos X std,0.9251,0.0,31
+EEG,FC3  Max Valueue,Oz  Max Valueue,0.9196,0.0,25
+HM,Pos Z range,Pos Z std,0.9047,0.0,31
+EEG,FC3  Max Valueue,Oz  Min Valueue,-0.9011,0.0,25
+EEG,Oz  Max Valueue,Oz  Min Valueue,-0.898,0.0,25
+EEG,Pz  Max Valueue,Pz  Min Valueue,-0.879,0.0,25
+EEG,FC3  Max Valueue,Pz  Max Valueue,0.8446,0.0,25
+EEG,FC3  Max Valueue,FCz  Min Valueue,-0.8191,0.0,25
+EEG,FCz  Min Valueue,Oz  Max Valueue,-0.808,0.0,25
+EEG,FCz  Max Valueue,FCz  Min Valueue,-0.7973,0.0,25
+EEG,FC3  Min Valueue,Oz  Max Valueue,-0.7973,0.0,25
+EEG,FC3  Min Valueue,Pz  Min Valueue,0.7955,0.0,25
+EEG,FCz  Max Valueue,Pz  Min Valueue,-0.7751,0.0,25
+EEG,FC3  Min Valueue,Oz  Min Valueue,0.7721,0.0,25
+EEG,FCz  Min Valueue,Pz  Min Valueue,0.7697,0.0,25
+EEG,FCz  Min Valueue,Oz  Min Valueue,0.7606,0.0,25
+EEG,FC3  Max Valueue,FC3  Min Valueue,-0.7393,0.0,25
+EEG,FCz  Min Valueue,Pz  Max Valueue,-0.7391,0.0,25
+EEG,Pz  Max Valueue,Oz  Max Valueue,0.7366,0.0,25
+EEG,FC3  Min Valueue,Pz  Max Valueue,-0.7355,0.0,25
+EEG,FC3  Min Valueue,FCz  Min Valueue,0.7315,0.0,25
+EEG,Pz  Max Valueue,Oz  Min Valueue,-0.7304,0.0,25
+EEG,FC3  Max Valueue,Pz  Min Valueue,-0.7232,0.0,25
+EEG,Pz  Min Valueue,Oz  Max Valueue,-0.7214,0.0,25
+EEG,Oz Delta Power,Oz Gamma Power,0.7075,0.0001,25
+EEG,Oz Delta Power,Oz Beta Power,0.7066,0.0001,25
+EEG,FC3 Max Latency,FCz Max Latency,0.6915,0.0001,25
+EEG,Oz Delta Power,Oz Alpha Power,0.6878,0.0001,25
+HM,Pitch std,Pos Z range,0.6831,0.0,31
+EEG,Oz Delta Power,Oz Theta Power,0.6814,0.0002,25
+HM,Roll range,Pos X range,0.6683,0.0,31
+EEG,FC3 Delta Power,Pz  Max Valueue,-0.663,0.0003,25
+HM,Roll std,Pos X range,0.6568,0.0001,31
+EEG,FCz  Max Valueue,Pz  Max Valueue,0.6463,0.0005,25
+HM,Pitch range,Pos Z range,0.6419,0.0001,31
+HM,Roll std,Pos X std,0.6401,0.0001,31
+EM,X std,Total Length,0.6207,0.0006,27
+EEG,Oz Delta Power,Pz  Max Valueue,-0.6122,0.0011,25
+HM,Pitch std,Pos Z std,0.6108,0.0003,31
+EEG,Pz  Min Valueue,Oz  Min Valueue,0.6071,0.0013,25
+EEG,FC3 Max Latency,Pz Max Latency,0.6066,0.0013,25
+EEG,FC3 Delta Power,Pz  Min Valueue,0.6019,0.0015,25
+HM,Roll range,Pos X std,0.5959,0.0004,31
+EEG,FCz Alpha Power,Oz Alpha Power,0.5898,0.0019,25
+EEG,FC3  Min Valueue,FCz  Max Valueue,-0.5889,0.002,25
+EEG,FCz Alpha Power,Oz Theta Power,0.5877,0.002,25
+HM,Pitch std,Yaw range,0.587,0.0005,31
+HM,Pitch range,Pos Z std,0.5855,0.0005,31
+HM,Pitch range,Yaw range,0.5848,0.0006,31
+EEG,Oz Delta Power,Oz  Max Valueue,-0.5766,0.0026,25
+HM,Pitch std,Yaw std,0.5743,0.0007,31
+EEG,FCz Theta Power,Oz Theta Power,0.5727,0.0028,25
+HM,Roll std,Pos Z std,0.5725,0.0008,31
+EEG,FCz Gamma Power,Oz Alpha Power,0.5722,0.0028,25
+EEG,FCz Theta Power,Oz Alpha Power,0.5717,0.0028,25
+EEG,FCz Beta Power,Oz Alpha Power,0.5715,0.0028,25
+EEG,FCz Delta Power,Pz Delta Power,0.5713,0.0029,25
+EEG,FCz Gamma Power,Oz Theta Power,0.5702,0.0029,25
+EEG,FCz Beta Power,Oz Theta Power,0.5681,0.003,25
+EEG,Oz Alpha Power,Pz  Max Valueue,-0.5675,0.0031,25
+EEG,FCz Alpha Power,Oz Gamma Power,0.5646,0.0033,25
+HM,Roll range,Pos Z std,0.564,0.001,31
+HM,Pitch range,Yaw std,0.5587,0.0011,31
+EEG,Oz Gamma Power,Pz  Max Valueue,-0.558,0.0038,25
+EEG,Oz Delta Power,FCz  Min Valueue,0.5571,0.0038,25
+EEG,Oz Theta Power,Pz  Max Valueue,-0.5568,0.0038,25
+EEG,FC3 Delta Power,FC3  Max Valueue,-0.5522,0.0042,25
+EEG,FCz Beta Power,Oz Gamma Power,0.5486,0.0045,25
+EEG,FC3 Theta Power,FCz Theta Power,0.5477,0.0046,25
+EEG,FCz Gamma Power,Oz Gamma Power,0.5476,0.0046,25
+EEG,FCz Alpha Power,Oz Beta Power,0.5459,0.0048,25
+EEG,FCz Theta Power,Oz Gamma Power,0.5458,0.0048,25
+EEG,Oz Delta Power,FC3  Max Valueue,-0.5417,0.0052,25
+EEG,FCz Beta Power,Oz Beta Power,0.5407,0.0053,25
+EEG,FCz  Max Valueue,Oz  Min Valueue,-0.5374,0.0056,25
+HM,Roll range,Pos Y std,0.5368,0.0018,31
+EEG,FC3  Max Valueue,FCz  Max Valueue,0.5342,0.006,25
+EEG,FCz Gamma Power,Oz Beta Power,0.529,0.0066,25
+EM,X std,Max Length,0.5279,0.0047,27
+EEG,FC3 Gamma Power,FCz Theta Power,0.5276,0.0067,25
+EEG,FCz Theta Power,Oz Beta Power,0.5227,0.0073,25
+HM,Pos X range,Pos Y range,0.5214,0.0026,31
+EEG,FC3 Beta Power,FCz Theta Power,0.5195,0.0078,25
+HM,Pos Y std,Pos Z std,0.5184,0.0028,31
+EEG,FC3 Theta Power,FCz Alpha Power,0.5151,0.0084,25
+EEG,FC3 Max Latency,Oz Max Latency,0.514,0.0086,25
+EEG,FC3 Alpha Power,FCz Theta Power,0.5137,0.0086,25
+EEG,FC3 Delta Power,FCz  Min Valueue,0.5117,0.0089,25
+EEG,FC3 Theta Power,FCz Gamma Power,0.5077,0.0096,25
+EEG,Oz Beta Power,Pz  Max Valueue,-0.5077,0.0096,25
+HM,Pitch std,Pos Y std,0.5073,0.0036,31
+EEG,FCz Max Latency,Pz Min Latency,0.5035,0.0103,25
+HM,Yaw range,Pos X range,0.5016,0.004,31
+HM,Pitch range,Pos Y std,0.4981,0.0044,31
+EEG,FCz  Max Valueue,Oz  Max Valueue,0.4947,0.0119,25
+EEG,FC3 Gamma Power,FCz Alpha Power,0.4901,0.0129,25
+HM,Yaw std,Pos Z std,0.4881,0.0053,31
+EEG,FC3 Delta Power,Oz  Max Valueue,-0.4851,0.014,25
+EEG,FC3 Beta Power,FCz Alpha Power,0.4835,0.0143,25
+EEG,FC3 Gamma Power,FCz Gamma Power,0.4823,0.0146,25
+HM,Yaw std,Pos X range,0.4815,0.0061,31
+HM,Yaw range,Pos X std,0.4808,0.0062,31
+EEG,FC3 Min Latency,Pz  Max Valueue,-0.4787,0.0155,25
+EEG,FCz Beta Power,FCz  Max Valueue,0.4774,0.0158,25
+EEG,Pz Delta Power,Oz Delta Power,0.4771,0.0159,25
+EEG,FC3 Delta Power,Oz Delta Power,0.4761,0.0161,25
+EEG,Oz Delta Power,Pz  Min Valueue,0.4752,0.0164,25
+EEG,FC3 Alpha Power,FCz Alpha Power,0.4751,0.0164,25
+HM,Roll range,Yaw range,0.4736,0.0071,31
+EEG,FC3 Beta Power,FCz Gamma Power,0.473,0.0169,25
+HM,Pos X range,Pos Y std,0.4724,0.0073,31
+HM,Yaw std,Pos Z range,0.4722,0.0073,31
+EEG,FCz Delta Power,Oz Delta Power,0.4721,0.0172,25
+HM,Roll std,Yaw std,0.4707,0.0075,31
+EEG,FCz Theta Power,Pz Delta Power,-0.4704,0.0177,25
+EEG,FCz Min Latency,Oz Max Latency,0.4692,0.018,25
+EEG,FC3 Alpha Power,FCz Gamma Power,0.4678,0.0184,25
+HM,Roll std,Yaw range,0.4677,0.008,31
+EEG,Oz Delta Power,Oz  Min Valueue,0.4671,0.0186,25
+HM,Roll range,Yaw std,0.4654,0.0083,31
+HM,Roll range,Pos Y range,0.4641,0.0085,31
+EEG,FC3 Max Latency,Oz Min Latency,0.4629,0.0198,25
+EEG,FC3 Beta Power,Oz Theta Power,0.4577,0.0214,25
+HM,Yaw std,Pos X std,0.4556,0.01,31
+EEG,Pz Min Latency,Oz Min Latency,0.4501,0.024,25
+EEG,FCz Beta Power,Pz Delta Power,-0.4497,0.0241,25
+EEG,FC3 Theta Power,Oz Theta Power,0.4471,0.025,25
+EEG,FCz Alpha Power,Pz Delta Power,-0.4469,0.0251,25
+HM,Yaw range,Pos Z std,0.446,0.0119,31
+EEG,Pz Max Latency,Pz  Min Valueue,0.4439,0.0262,25
+EEG,FCz Max Latency,Pz Max Latency,0.4404,0.0276,25
+HM,Yaw range,Pos Y std,0.4379,0.0138,31
+EEG,FCz Gamma Power,Pz Delta Power,-0.4363,0.0292,25
+EEG,Oz Theta Power,Pz  Min Valueue,0.4348,0.0298,25
+EEG,FC3 Theta Power,FCz Beta Power,0.4345,0.03,25
+HM,Pos X range,Pos Z std,0.4339,0.0147,31
+EEG,FCz Gamma Power,FCz  Max Valueue,0.4297,0.0321,25
+EEG,FC3 Beta Power,Pz Min Latency,0.4285,0.0326,25
+EEG,FCz Max Latency,Oz Min Latency,0.4266,0.0335,25
+EEG,Oz Gamma Power,Pz  Min Valueue,0.4256,0.0339,25
+EEG,Oz Alpha Power,Pz  Min Valueue,0.4246,0.0344,25
+HM,Roll std,Pos Y std,0.422,0.018,31
+EEG,FC3 Alpha Power,Pz Min Latency,0.4216,0.0358,25
+HM,Yaw range,Pos Z range,0.4213,0.0183,31
+HM,Pos Y std,Pos Z range,0.4183,0.0192,31
+EEG,FC3 Beta Power,Oz Gamma Power,0.418,0.0376,25
+EEG,Oz Delta Power,FC3 Min Latency,0.4165,0.0383,25
+EEG,Pz Beta Power,Oz  Max Valueue,0.4157,0.0388,25
+EEG,FC3 Alpha Power,Oz Theta Power,0.4149,0.0392,25
+EEG,FC3 Theta Power,Oz Gamma Power,0.414,0.0396,25
+EEG,FC3  Max Valueue,FC3 Min Latency,-0.412,0.0407,25
+EEG,FC3 Gamma Power,Oz Theta Power,0.4097,0.0419,25
+EEG,FC3 Beta Power,Oz Alpha Power,0.4095,0.0421,25
+EEG,FC3 Theta Power,Pz Min Latency,0.4087,0.0425,25
+EEG,Pz  Min Valueue,Oz Max Latency,0.4075,0.0432,25
+HM,Pos Y range,Pos Z std,0.4054,0.0237,31
+EEG,Pz Delta Power,FCz  Min Valueue,0.4053,0.0444,25
+EEG,FC3 Beta Power,FCz Beta Power,0.4049,0.0447,25
+EEG,FCz Alpha Power,FCz  Max Valueue,0.4046,0.0449,25
+EEG,FC3 Theta Power,Oz Alpha Power,0.4033,0.0456,25
+EEG,FC3 Gamma Power,FCz Beta Power,0.4033,0.0456,25
+EEG,FC3 Gamma Power,Pz Min Latency,0.4025,0.046,25
+EEG,Oz  Max Valueue,Oz Max Latency,-0.4024,0.0461,25
+EM,Total Length,Max Length,0.4023,0.0375,27
+EEG,FC3 Max Latency,FCz Min Latency,0.3988,0.0483,25
+EEG,Pz Alpha Power,Oz  Max Valueue,0.3971,0.0494,25
+HM,Roll std,Pos Z range,0.3966,0.0272,31
+HM,Roll std,Pitch range,0.3843,0.0328,31
+HM,Yaw std,Pos Y std,0.3813,0.0343,31
+HM,Roll range,Pos Z range,0.3765,0.0368,31
+HM,Roll std,Pitch std,0.3686,0.0413,31
+HM,Pos X range,Pos Z range,0.3618,0.0455,31

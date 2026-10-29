@@ -1,0 +1,116 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2023-08-19T09:35:01.5720950+08:00",
+            "DataID": "10020",
+            "FocusName": "LetfBluePaper",
+            "FocusPoint": "(5.1, 2.4, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.5926670+08:00",
+            "DataID": "10020",
+            "FocusName": "Question(Clone)(Clone)",
+            "FocusPoint": "(1.8, 0.6, 4.0)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.6126190+08:00",
+            "DataID": "10020",
+            "FocusName": "LetfBluePaper",
+            "FocusPoint": "(5.2, 2.2, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.6342230+08:00",
+            "DataID": "10020",
+            "FocusName": "LetfBluePaper",
+            "FocusPoint": "(5.0, 2.3, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.6362940+08:00",
+            "DataID": "10020",
+            "FocusName": "LetfBluePaper",
+            "FocusPoint": "(5.0, 2.3, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.6581550+08:00",
+            "DataID": "10020",
+            "FocusName": "LetfBluePaper",
+            "FocusPoint": "(5.2, 2.2, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.6782810+08:00",
+            "DataID": "10020",
+            "FocusName": "Question(Clone)(Clone)",
+            "FocusPoint": "(1.8, 0.6, 4.0)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.6993250+08:00",
+            "DataID": "10020",
+            "FocusName": "Question(Clone)(Clone)",
+            "FocusPoint": "(1.8, 0.6, 4.0)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.7198900+08:00",
+            "DataID": "10020",
+            "FocusName": "LetfGreenPaper",
+            "FocusPoint": "(4.5, 2.5, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.8514890+08:00",
+            "DataID": "10020",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.4, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.9622370+08:00",
+            "DataID": "10020",
+            "FocusName": "YoyoHead",
+            "FocusPoint": "(-0.4, 0.5, 3.0)",
+            "FocusNormal": "(-0.1, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:01.9867090+08:00",
+            "DataID": "10020",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 2.4)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:02.0068560+08:00",
+            "DataID": "10020",
+            "FocusName": "Q4RedCuboid_1(Clone)",
+            "FocusPoint": "(-0.4, 0.4, 3.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:02.0287730+08:00",
+            "DataID": "10020",
+            "FocusName": "RightTable",
+            "FocusPoint": "(-0.2, 0.3, 3.9)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:02.0522650+08:00",
+            "DataID": "10020",
+            "FocusName": "RightTable",
+            "FocusPoint": "(-0.9, 0.2, 3.9)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:35:02.0743210+08:00",
+            "DataID": "10020",
+            "FocusName": "UserTable",
+            "FocusPoint": "(1.0, 0.3, 4.4)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        }
+    ]
+}

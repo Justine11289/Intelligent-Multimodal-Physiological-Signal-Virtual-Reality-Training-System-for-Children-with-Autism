@@ -1,0 +1,4 @@
+Level,Comparison,Category,Feature_X (X: Neutral),Feature_Y (Y: Monetary),r_value,p_value,N
+Primary,Monetary_vs_Neutral,Latency,Oz Max Latency,FCz Max Latency,-0.4005,0.0473,25
+Primary,Monetary_vs_Neutral,Latency,Oz Min Latency,Pz Max Latency,0.5263,0.0069,25
+Primary,Monetary_vs_Neutral,Latency,Pz Max Latency,Oz Max Latency,-0.4442,0.0261,25

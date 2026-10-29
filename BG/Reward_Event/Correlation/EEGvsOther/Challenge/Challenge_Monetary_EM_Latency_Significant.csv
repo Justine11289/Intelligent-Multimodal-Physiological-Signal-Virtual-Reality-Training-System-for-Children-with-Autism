@@ -1,0 +1,4 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Challenge,Monetary,EM,Latency,FCz Max Latency,Max Length,0.3807,0.0416,29
+IndividualMode,Challenge,Monetary,EM,Latency,Pz Min Latency,Total Length,0.3873,0.0379,29
+IndividualMode,Challenge,Monetary,EM,Latency,Oz Min Latency,Max Length,-0.4782,0.0087,29

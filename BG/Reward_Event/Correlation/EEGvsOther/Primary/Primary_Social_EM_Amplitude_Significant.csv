@@ -1,0 +1,3 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Primary,Social,EM,Amplitude,FCz Max Amplitude,Y std,0.6462,0.0016,21
+IndividualMode,Primary,Social,EM,Amplitude,FCz Min Amplitude,Y std,-0.4818,0.027,21

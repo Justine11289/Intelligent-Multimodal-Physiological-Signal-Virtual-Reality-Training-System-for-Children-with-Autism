@@ -1,0 +1,8 @@
+Analysis_Type,Comparison,Category,Feature_X (X: Monetary),Feature_Y (Y: Social),r_value,p_value,N
+Average,Social_vs_Monetary,Latency,FCz Min Latency,FC3 Max Latency,0.5341,0.0272,17
+Average,Social_vs_Monetary,Latency,Oz Min Latency,FC3 Max Latency,0.5574,0.0201,17
+Average,Social_vs_Monetary,Latency,FCz Min Latency,FC3 Min Latency,0.5044,0.039,17
+Average,Social_vs_Monetary,Latency,Oz Min Latency,FCz Max Latency,0.7065,0.0015,17
+Average,Social_vs_Monetary,Latency,Oz Max Latency,FCz Min Latency,0.5057,0.0384,17
+Average,Social_vs_Monetary,Latency,Oz Min Latency,Pz Max Latency,0.617,0.0083,17
+Average,Social_vs_Monetary,Latency,Pz Max Latency,Oz Max Latency,0.6296,0.0068,17

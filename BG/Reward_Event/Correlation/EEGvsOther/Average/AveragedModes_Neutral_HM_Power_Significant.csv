@@ -1,0 +1,9 @@
+Analysis_Type,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+AveragedModes,Neutral,HM,Power,Oz Delta Power,Pos Y range,0.4984,0.0417,17
+AveragedModes,Neutral,HM,Power,Oz Delta Power,Pos Y std,0.4923,0.0447,17
+AveragedModes,Neutral,HM,Power,Oz Alpha Power,Pos Y range,0.4948,0.0435,17
+AveragedModes,Neutral,HM,Power,Oz Alpha Power,Pos Y std,0.4967,0.0425,17
+AveragedModes,Neutral,HM,Power,Oz Beta Power,Pos Y range,0.5119,0.0357,17
+AveragedModes,Neutral,HM,Power,Oz Beta Power,Pos Y std,0.5044,0.039,17
+AveragedModes,Neutral,HM,Power,Oz Gamma Power,Pos Y range,0.5069,0.0378,17
+AveragedModes,Neutral,HM,Power,Oz Gamma Power,Pos Y std,0.5072,0.0377,17

@@ -1,0 +1,10 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Primary,Social,HM,Power,FC3 Delta Power,Pos Y range,-0.4038,0.0453,25
+IndividualMode,Primary,Social,HM,Power,FC3 Delta Power,Pos Y std,-0.4405,0.0275,25
+IndividualMode,Primary,Social,HM,Power,FCz Beta Power,Pos Z std,-0.4072,0.0434,25
+IndividualMode,Primary,Social,HM,Power,Pz Theta Power,Yaw range,-0.4049,0.0447,25
+IndividualMode,Primary,Social,HM,Power,Pz Theta Power,Yaw std,-0.4181,0.0376,25
+IndividualMode,Primary,Social,HM,Power,Pz Beta Power,Yaw std,-0.4011,0.0469,25
+IndividualMode,Primary,Social,HM,Power,Pz Gamma Power,Yaw range,-0.4079,0.043,25
+IndividualMode,Primary,Social,HM,Power,Pz Gamma Power,Yaw std,-0.4175,0.0378,25
+IndividualMode,Primary,Social,HM,Power,Oz Delta Power,Pos Y std,-0.4405,0.0275,25

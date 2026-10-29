@@ -1,0 +1,823 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2024-04-21T11:45:22.0951290+08:00",
+            "DataID": "12011",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.7, 1.5, 1.4)",
+            "FocusNormal": "(0.7, 0.0, 0.7)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.0965430+08:00",
+            "DataID": "12011",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.7, 1.5, 1.4)",
+            "FocusNormal": "(0.7, 0.0, 0.7)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.1187530+08:00",
+            "DataID": "12011",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.7, 1.5, 1.3)",
+            "FocusNormal": "(0.7, 0.0, 0.7)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.1427570+08:00",
+            "DataID": "12011",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.7, 1.5, 1.4)",
+            "FocusNormal": "(0.7, 0.0, 0.7)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.1646470+08:00",
+            "DataID": "12011",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.4, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.1869560+08:00",
+            "DataID": "12011",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.6, 1.5, 1.3)",
+            "FocusNormal": "(0.7, 0.0, 0.7)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.2093910+08:00",
+            "DataID": "12011",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.2, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.2345670+08:00",
+            "DataID": "12011",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.2, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.2587790+08:00",
+            "DataID": "12011",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.6, 1.5, 1.3)",
+            "FocusNormal": "(0.8, 0.0, 0.7)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.2599330+08:00",
+            "DataID": "12011",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.6, 1.5, 1.3)",
+            "FocusNormal": "(0.8, 0.0, 0.7)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.2833360+08:00",
+            "DataID": "12011",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.6, 1.5, 1.3)",
+            "FocusNormal": "(0.8, 0.0, 0.7)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.3077810+08:00",
+            "DataID": "12011",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.2, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.3316640+08:00",
+            "DataID": "12011",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.2, 1.6, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.8725530+08:00",
+            "DataID": "12011",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.5, 0.5, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.9270600+08:00",
+            "DataID": "12011",
+            "FocusName": "MiddleTable",
+            "FocusPoint": "(2.3, 0.3, 2.4)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:22.9295400+08:00",
+            "DataID": "12011",
+            "FocusName": "MiddleTable",
+            "FocusPoint": "(2.3, 0.3, 2.4)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.0871620+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.9)",
+            "FocusNormal": "(-0.9, 0.0, 0.4)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.5977060+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.2, 0.5, 4.1)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.6197160+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.2, 0.6, 4.0)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.6397730+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.2, 0.6, 4.0)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.6615950+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.2, 0.6, 4.0)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.6820890+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.2, 0.6, 4.0)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.7024900+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.1, 0.6, 3.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.7233780+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.1, 0.5, 3.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.7873260+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.1, 0.5, 3.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.3)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:23.9610120+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.1, 0.4, 3.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.3)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.0070380+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.1, 0.4, 3.9)",
+            "FocusNormal": "(-0.9, 0.0, 0.3)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.0736860+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.1, 0.5, 4.0)",
+            "FocusNormal": "(-0.9, 0.0, 0.3)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.0952900+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.1, 0.5, 3.9)",
+            "FocusNormal": "(-0.9, 0.0, 0.3)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.1178920+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.2, 0.5, 4.0)",
+            "FocusNormal": "(-0.9, 0.0, 0.3)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.1409420+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.2, 0.5, 4.0)",
+            "FocusNormal": "(-0.9, 0.0, 0.3)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.1627300+08:00",
+            "DataID": "12011",
+            "FocusName": "GreenHead",
+            "FocusPoint": "(4.1, 0.6, 3.9)",
+            "FocusNormal": "(-0.9, 0.0, 0.3)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.1856820+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.4, 2.3)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.2082240+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.3, 0.5, 2.9)",
+            "FocusNormal": "(0.3, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.2298020+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.3, 0.5, 2.9)",
+            "FocusNormal": "(0.3, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.2513130+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.2735340+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.2951010+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.2959890+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.3155330+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.3370420+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5146430+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.9)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5273080+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.5, 2.2)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5287510+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.5, 2.2)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5297440+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.5, 2.2)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5306280+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.5, 2.2)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5316350+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.5, 2.2)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5330460+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.5, 2.2)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5340330+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.5, 2.2)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5348320+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.5, 2.2)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5356650+08:00",
+            "DataID": "12011",
+            "FocusName": "Tree",
+            "FocusPoint": "(5.9, 0.5, 2.2)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.5497790+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.2)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.6027270+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.6039810+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.6368920+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.6631430+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.6638720+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.6863630+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.7094040+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.7319210+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.7553420+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.7779290+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.7791250+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.7990240+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.8221800+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.8435510+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.6, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.8654310+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.8891800+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.9108530+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.1)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:24.9319070+08:00",
+            "DataID": "12011",
+            "FocusName": "HatHead",
+            "FocusPoint": "(4.2, 0.5, 2.8)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.0422190+08:00",
+            "DataID": "12011",
+            "FocusName": "MiddleTable",
+            "FocusPoint": "(2.2, 0.3, 2.4)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.0646210+08:00",
+            "DataID": "12011",
+            "FocusName": "MiddleTable",
+            "FocusPoint": "(1.9, 0.3, 2.4)",
+            "FocusNormal": "(-1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.1094490+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.5, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.1324260+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.5, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.1551440+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.1565200+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.1764380+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.1983080+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.2217380+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.2433890+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.2656730+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.2886760+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.3128220+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.3350400+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.3358650+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.3582380+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.3802640+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.4017670+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.4243050+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.4460380+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.4679140+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.4890280+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.5105960+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.5323170+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.5332620+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.5541560+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.5749530+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.5963210+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.6179020+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.6402300+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.6631420+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.3, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.6879760+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.8)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.7108780+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.7349200+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.7586970+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.7598610+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.7)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.7809400+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.8022960+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.8250050+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.8467290+08:00",
+            "DataID": "12011",
+            "FocusName": "UserTable",
+            "FocusPoint": "(1.4, 0.3, 3.5)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.8687320+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.8920670+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.9146100+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.9154630+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.9374950+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.9605170+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-04-21T11:45:25.9823500+08:00",
+            "DataID": "12011",
+            "FocusName": "UserBuildArea",
+            "FocusPoint": "(1.4, 0.3, 3.6)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        }
+    ]
+}

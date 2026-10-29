@@ -1,0 +1,6 @@
+Analysis_Type,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+AveragedModes,Neutral,HM,Latency,FC3 Min Latency,Pos Y range,-0.4995,0.0412,17
+AveragedModes,Neutral,HM,Latency,FC3 Min Latency,Pos Y std,-0.5213,0.0319,17
+AveragedModes,Neutral,HM,Latency,Pz Min Latency,Pitch std,-0.5192,0.0327,17
+AveragedModes,Neutral,HM,Latency,Oz Min Latency,Pos Z range,0.6946,0.002,17
+AveragedModes,Neutral,HM,Latency,Oz Min Latency,Pos Z std,0.6526,0.0045,17

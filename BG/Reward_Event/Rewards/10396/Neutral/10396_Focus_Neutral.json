@@ -1,0 +1,781 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2023-08-12T10:01:34.2722560+08:00",
+            "DataID": "10396",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.5, 0.7, 3.7)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.0267210+08:00",
+            "DataID": "10396",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.7, 3.7)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.0923470+08:00",
+            "DataID": "10396",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.7, 3.7)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.0938170+08:00",
+            "DataID": "10396",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.7, 3.7)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.1935580+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.2202590+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.2237800+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.2393020+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.2616450+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.2849550+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.3167940+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.7, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.3491980+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.3516760+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.3835750+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.3864790+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.4165210+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.4397390+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.4417890+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.4712560+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.4949390+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.5186710+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.5211900+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.5417710+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.5715380+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.5942600+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.5971000+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.6192520+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.6408250+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.6657840+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.6940600+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.7209080+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.7227040+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.7421580+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.7718170+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.7958300+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.8211790+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.8240900+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.8444970+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.8725700+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.8964660+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:35.8996400+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.2737490+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.2967370+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.2993400+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.3211220+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.3412730+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.0)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.3651090+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.3862880+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.4098740+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.4349710+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.4632120+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.4662610+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.4857570+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.5086460+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.5328930+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.5574670+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.5790070+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.5810600+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.6071480+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.7092280+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.7336670+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.7641600+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.8083390+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.8316710+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.8777440+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.8791390+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.9079800+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.1, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:36.9875180+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.0112880+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.0414980+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.0661410+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.0690010+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.3019850+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.3317080+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.3549810+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.3871340+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.4117620+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.4141690+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.4426230+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.4675630+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.4695240+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.4908680+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.5149280+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.5198090+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.5427230+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.5662890+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:37.5884310+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.4259550+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.2, 2.4, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.4561270+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.5, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.4797790+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.4832900+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.5036130+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.5269690+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.5566400+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 2.2, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.5898280+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.2, 2.2, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.5911440+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.2, 2.2, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.6147270+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.6168570+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 2.1, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.6456350+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.6693050+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.6921340+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.7182670+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.7205440+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.1, 2.0, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.7460260+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.0, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.7695650+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(0.2, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.7922390+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.8386270+08:00",
+            "DataID": "10396",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-0.9, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.8405590+08:00",
+            "DataID": "10396",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-0.9, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:38.9135960+08:00",
+            "DataID": "10396",
+            "FocusName": "RightBluePaper",
+            "FocusPoint": "(-1.1, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:39.0477570+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.5, 1.8, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-12T10:01:39.0718730+08:00",
+            "DataID": "10396",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.5, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        }
+    ]
+}

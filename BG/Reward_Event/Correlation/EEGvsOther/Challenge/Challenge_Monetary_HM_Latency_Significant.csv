@@ -1,0 +1,9 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Challenge,Monetary,HM,Latency,FC3 Max Latency,Yaw range,-0.3529,0.044,33
+IndividualMode,Challenge,Monetary,HM,Latency,FC3 Min Latency,Pos Z range,-0.3547,0.0428,33
+IndividualMode,Challenge,Monetary,HM,Latency,FCz Max Latency,Roll std,0.3669,0.0357,33
+IndividualMode,Challenge,Monetary,HM,Latency,FCz Max Latency,Yaw std,0.3473,0.0477,33
+IndividualMode,Challenge,Monetary,HM,Latency,Oz Max Latency,Pos X range,0.4096,0.0179,33
+IndividualMode,Challenge,Monetary,HM,Latency,Oz Max Latency,Pos X std,0.351,0.0452,33
+IndividualMode,Challenge,Monetary,HM,Latency,Oz Min Latency,Yaw range,-0.3599,0.0396,33
+IndividualMode,Challenge,Monetary,HM,Latency,Oz Min Latency,Yaw std,-0.3704,0.0338,33

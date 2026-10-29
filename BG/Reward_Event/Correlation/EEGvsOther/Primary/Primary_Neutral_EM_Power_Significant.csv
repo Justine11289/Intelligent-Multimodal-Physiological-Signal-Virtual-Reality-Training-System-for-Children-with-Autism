@@ -1,0 +1,13 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Primary,Neutral,EM,Power,Pz Theta Power,Y std,0.7182,0.0002,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Theta Power,Total Length,0.5767,0.0062,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Theta Power,Max Length,0.6941,0.0005,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Alpha Power,Y std,0.6966,0.0005,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Alpha Power,Total Length,0.5406,0.0114,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Alpha Power,Max Length,0.6618,0.0011,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Beta Power,Y std,0.6853,0.0006,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Beta Power,Total Length,0.4471,0.0422,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Beta Power,Max Length,0.6611,0.0011,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Gamma Power,Y std,0.7312,0.0002,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Gamma Power,Total Length,0.5269,0.0141,21
+IndividualMode,Primary,Neutral,EM,Power,Pz Gamma Power,Max Length,0.6616,0.0011,21

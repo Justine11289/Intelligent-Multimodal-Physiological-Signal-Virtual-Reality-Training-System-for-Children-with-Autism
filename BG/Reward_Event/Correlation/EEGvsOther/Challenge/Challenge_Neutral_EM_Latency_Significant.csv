@@ -1,0 +1,3 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Challenge,Neutral,EM,Latency,FCz Max Latency,Y mean,-0.4386,0.0411,22
+IndividualMode,Challenge,Neutral,EM,Latency,Oz Max Latency,Y mean,-0.5002,0.0178,22

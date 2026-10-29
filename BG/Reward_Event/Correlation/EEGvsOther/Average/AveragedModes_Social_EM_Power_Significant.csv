@@ -1,0 +1,8 @@
+Analysis_Type,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+AveragedModes,Social,EM,Power,FCz Delta Power,X std,-0.6185,0.014,15
+AveragedModes,Social,EM,Power,Pz Delta Power,Total Length,-0.5526,0.0326,15
+AveragedModes,Social,EM,Power,Pz Theta Power,X std,-0.6885,0.0045,15
+AveragedModes,Social,EM,Power,Pz Alpha Power,X std,-0.6683,0.0065,15
+AveragedModes,Social,EM,Power,Pz Beta Power,X std,-0.6744,0.0058,15
+AveragedModes,Social,EM,Power,Pz Gamma Power,X std,-0.6742,0.0058,15
+AveragedModes,Social,EM,Power,Oz Delta Power,Total Length,-0.5421,0.0368,15

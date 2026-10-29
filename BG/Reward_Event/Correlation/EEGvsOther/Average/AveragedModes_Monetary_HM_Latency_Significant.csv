@@ -1,0 +1,3 @@
+Analysis_Type,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+AveragedModes,Monetary,HM,Latency,FCz Max Latency,Roll range,0.3678,0.0496,29
+AveragedModes,Monetary,HM,Latency,FCz Max Latency,Roll std,0.3938,0.0345,29

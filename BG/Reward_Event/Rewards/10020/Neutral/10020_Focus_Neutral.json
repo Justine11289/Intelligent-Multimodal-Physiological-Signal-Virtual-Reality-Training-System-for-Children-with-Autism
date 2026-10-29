@@ -1,0 +1,74 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2023-08-19T09:33:55.2506400+08:00",
+            "DataID": "10020",
+            "FocusName": "UserTable",
+            "FocusPoint": "(1.2, 0.3, 4.3)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:33:55.2521170+08:00",
+            "DataID": "10020",
+            "FocusName": "UserTable",
+            "FocusPoint": "(1.2, 0.3, 4.3)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:33:55.3029270+08:00",
+            "DataID": "10020",
+            "FocusName": "UserTable",
+            "FocusPoint": "(1.2, 0.3, 4.4)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:33:56.0388050+08:00",
+            "DataID": "10020",
+            "FocusName": "UserTable",
+            "FocusPoint": "(1.2, 0.3, 4.4)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:33:56.2045260+08:00",
+            "DataID": "10020",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.0, 0.5, 4.3)",
+            "FocusNormal": "(-0.3, -0.9, -0.3)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:33:56.2510860+08:00",
+            "DataID": "10020",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.6, 4.3)",
+            "FocusNormal": "(0.6, -0.7, -0.3)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:33:56.2739040+08:00",
+            "DataID": "10020",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.6, 4.3)",
+            "FocusNormal": "(0.7, -0.6, -0.5)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:33:56.2754990+08:00",
+            "DataID": "10020",
+            "FocusName": "GreenTriggerBall",
+            "FocusPoint": "(1.2, 0.6, 4.3)",
+            "FocusNormal": "(0.7, -0.6, -0.5)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:33:57.3635590+08:00",
+            "DataID": "10020",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.2, 2.3, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        },
+        {
+            "Timestamp": "2023-08-19T09:33:57.3853880+08:00",
+            "DataID": "10020",
+            "FocusName": "RightRedPaper",
+            "FocusPoint": "(-0.3, 1.9, 0.1)",
+            "FocusNormal": "(0.0, 0.0, 1.0)"
+        }
+    ]
+}

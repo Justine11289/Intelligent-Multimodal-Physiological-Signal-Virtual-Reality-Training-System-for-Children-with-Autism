@@ -1,0 +1,3 @@
+Level,Comparison,Category,Feature_X (X: Monetary),Feature_Y (Y: Social),r_value,p_value,N
+Challenge,Social_vs_Monetary,Latency,Oz Min Latency,FCz Max Latency,0.636,0.0008,24
+Challenge,Social_vs_Monetary,Latency,Pz Max Latency,Oz Max Latency,0.4569,0.0248,24

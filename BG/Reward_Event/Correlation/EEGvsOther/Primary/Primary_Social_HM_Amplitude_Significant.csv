@@ -1,0 +1,17 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Primary,Social,HM,Amplitude,FC3 Max Amplitude,Roll range,0.4815,0.0148,25
+IndividualMode,Primary,Social,HM,Amplitude,FC3 Max Amplitude,Pos Y range,0.6661,0.0003,25
+IndividualMode,Primary,Social,HM,Amplitude,FC3 Max Amplitude,Pos Y std,0.6289,0.0008,25
+IndividualMode,Primary,Social,HM,Amplitude,FC3 Min Amplitude,Pos Y range,-0.4075,0.0432,25
+IndividualMode,Primary,Social,HM,Amplitude,FCz Max Amplitude,Pos Y range,0.4086,0.0426,25
+IndividualMode,Primary,Social,HM,Amplitude,FCz Max Amplitude,Pos Y std,0.417,0.0381,25
+IndividualMode,Primary,Social,HM,Amplitude,FCz Min Amplitude,Pos Y range,-0.6752,0.0002,25
+IndividualMode,Primary,Social,HM,Amplitude,FCz Min Amplitude,Pos Y std,-0.6659,0.0003,25
+IndividualMode,Primary,Social,HM,Amplitude,Pz Max Amplitude,Roll range,0.468,0.0183,25
+IndividualMode,Primary,Social,HM,Amplitude,Pz Max Amplitude,Pos Y range,0.522,0.0074,25
+IndividualMode,Primary,Social,HM,Amplitude,Pz Max Amplitude,Pos Y std,0.5398,0.0053,25
+IndividualMode,Primary,Social,HM,Amplitude,Pz Min Amplitude,Pos Y std,-0.4046,0.0448,25
+IndividualMode,Primary,Social,HM,Amplitude,Oz Max Amplitude,Pos Y range,0.5784,0.0025,25
+IndividualMode,Primary,Social,HM,Amplitude,Oz Max Amplitude,Pos Y std,0.5333,0.006,25
+IndividualMode,Primary,Social,HM,Amplitude,Oz Min Amplitude,Pos Y range,-0.6729,0.0002,25
+IndividualMode,Primary,Social,HM,Amplitude,Oz Min Amplitude,Pos Y std,-0.6236,0.0009,25

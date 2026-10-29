@@ -1,0 +1,10 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Challenge,Neutral,HM,Amplitude,FCz Max Amplitude,Pos X range,0.5508,0.0053,24
+IndividualMode,Challenge,Neutral,HM,Amplitude,FCz Max Amplitude,Pos X std,0.5682,0.0038,24
+IndividualMode,Challenge,Neutral,HM,Amplitude,Pz Max Amplitude,Pos X range,0.447,0.0285,24
+IndividualMode,Challenge,Neutral,HM,Amplitude,Pz Max Amplitude,Pos X std,0.4546,0.0256,24
+IndividualMode,Challenge,Neutral,HM,Amplitude,Oz Max Amplitude,Pitch range,0.4715,0.02,24
+IndividualMode,Challenge,Neutral,HM,Amplitude,Oz Max Amplitude,Pitch std,0.4853,0.0162,24
+IndividualMode,Challenge,Neutral,HM,Amplitude,Oz Max Amplitude,Pos X range,0.5194,0.0093,24
+IndividualMode,Challenge,Neutral,HM,Amplitude,Oz Max Amplitude,Pos X std,0.5297,0.0078,24
+IndividualMode,Challenge,Neutral,HM,Amplitude,Oz Max Amplitude,Pos Y range,0.4293,0.0363,24

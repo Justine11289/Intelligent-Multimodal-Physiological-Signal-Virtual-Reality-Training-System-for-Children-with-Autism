@@ -1,0 +1,10 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Primary,Monetary,HM,Power,FC3 Delta Power,Roll range,-0.3948,0.0209,34
+IndividualMode,Primary,Monetary,HM,Power,FC3 Delta Power,Roll std,-0.4304,0.011,34
+IndividualMode,Primary,Monetary,HM,Power,FCz Delta Power,Roll range,-0.5469,0.0008,34
+IndividualMode,Primary,Monetary,HM,Power,FCz Delta Power,Roll std,-0.5186,0.0017,34
+IndividualMode,Primary,Monetary,HM,Power,Pz Delta Power,Roll range,-0.4349,0.0102,34
+IndividualMode,Primary,Monetary,HM,Power,Pz Delta Power,Roll std,-0.4228,0.0127,34
+IndividualMode,Primary,Monetary,HM,Power,Pz Delta Power,Yaw range,-0.3701,0.0312,34
+IndividualMode,Primary,Monetary,HM,Power,Oz Delta Power,Roll range,-0.5374,0.001,34
+IndividualMode,Primary,Monetary,HM,Power,Oz Delta Power,Roll std,-0.5166,0.0018,34

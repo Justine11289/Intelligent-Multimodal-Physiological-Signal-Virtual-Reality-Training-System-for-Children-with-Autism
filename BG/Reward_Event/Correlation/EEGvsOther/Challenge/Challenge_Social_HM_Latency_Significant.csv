@@ -1,0 +1,7 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Challenge,Social,HM,Latency,FC3 Min Latency,Roll range,0.5029,0.0123,24
+IndividualMode,Challenge,Social,HM,Latency,FC3 Min Latency,Roll std,0.5464,0.0057,24
+IndividualMode,Challenge,Social,HM,Latency,Pz Max Latency,Roll range,0.469,0.0208,24
+IndividualMode,Challenge,Social,HM,Latency,Pz Max Latency,Roll std,0.4327,0.0347,24
+IndividualMode,Challenge,Social,HM,Latency,Oz Max Latency,Pos Z range,0.4194,0.0413,24
+IndividualMode,Challenge,Social,HM,Latency,Oz Max Latency,Pos Z std,0.4141,0.0442,24

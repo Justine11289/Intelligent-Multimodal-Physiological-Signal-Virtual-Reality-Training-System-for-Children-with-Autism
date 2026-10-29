@@ -1,0 +1,6 @@
+Analysis_Type,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+AveragedModes,Monetary,HM,Amplitude,FCz Max Amplitude,Yaw range,0.3723,0.0467,29
+AveragedModes,Monetary,HM,Amplitude,FCz Max Amplitude,Yaw std,0.4574,0.0126,29
+AveragedModes,Monetary,HM,Amplitude,Pz Max Amplitude,Yaw range,0.4902,0.0069,29
+AveragedModes,Monetary,HM,Amplitude,Pz Max Amplitude,Yaw std,0.545,0.0022,29
+AveragedModes,Monetary,HM,Amplitude,Pz Min Amplitude,Yaw std,-0.3696,0.0485,29

@@ -1,0 +1,3 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Challenge,Wanting,HM,Amplitude,FC3 Min Amplitude,Yaw range,-0.3776,0.0303,33
+IndividualMode,Challenge,Wanting,HM,Amplitude,FC3 Min Amplitude,Yaw std,-0.3836,0.0275,33

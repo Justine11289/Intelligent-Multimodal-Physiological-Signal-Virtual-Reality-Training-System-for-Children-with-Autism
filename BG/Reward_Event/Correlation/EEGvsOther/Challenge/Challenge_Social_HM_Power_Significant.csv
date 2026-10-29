@@ -1,0 +1,60 @@
+Analysis,Level,Reward,Modality_X,Category_Y,EEG_Feature_Y,Other_Feature_X,r_value,p_value,N
+IndividualMode,Challenge,Social,HM,Power,FC3 Theta Power,Yaw range,0.5027,0.0123,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Theta Power,Yaw std,0.5091,0.0111,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Theta Power,Pos X range,0.4725,0.0197,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Theta Power,Pos X std,0.4683,0.021,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Alpha Power,Yaw range,0.5162,0.0098,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Alpha Power,Yaw std,0.5217,0.0089,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Alpha Power,Pos X range,0.4797,0.0177,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Alpha Power,Pos X std,0.4725,0.0197,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Alpha Power,Pos Z range,0.4227,0.0396,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Alpha Power,Pos Z std,0.4455,0.0291,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Beta Power,Yaw range,0.464,0.0224,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Beta Power,Yaw std,0.4667,0.0215,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Beta Power,Pos X range,0.4448,0.0294,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Beta Power,Pos X std,0.4369,0.0328,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Beta Power,Pos Z range,0.4119,0.0455,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Beta Power,Pos Z std,0.4349,0.0337,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Gamma Power,Yaw range,0.498,0.0133,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Gamma Power,Yaw std,0.5023,0.0124,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Gamma Power,Pos X range,0.4664,0.0216,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Gamma Power,Pos X std,0.46,0.0237,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Gamma Power,Pos Z range,0.4107,0.0462,24
+IndividualMode,Challenge,Social,HM,Power,FC3 Gamma Power,Pos Z std,0.4319,0.0351,24
+IndividualMode,Challenge,Social,HM,Power,FCz Theta Power,Yaw range,0.4502,0.0273,24
+IndividualMode,Challenge,Social,HM,Power,FCz Theta Power,Yaw std,0.4534,0.0261,24
+IndividualMode,Challenge,Social,HM,Power,FCz Theta Power,Pos X std,0.408,0.0478,24
+IndividualMode,Challenge,Social,HM,Power,FCz Alpha Power,Yaw range,0.5385,0.0066,24
+IndividualMode,Challenge,Social,HM,Power,FCz Alpha Power,Yaw std,0.5431,0.0061,24
+IndividualMode,Challenge,Social,HM,Power,FCz Alpha Power,Pos X range,0.4711,0.0201,24
+IndividualMode,Challenge,Social,HM,Power,FCz Alpha Power,Pos X std,0.4813,0.0173,24
+IndividualMode,Challenge,Social,HM,Power,FCz Beta Power,Yaw range,0.43,0.036,24
+IndividualMode,Challenge,Social,HM,Power,FCz Beta Power,Yaw std,0.4321,0.035,24
+IndividualMode,Challenge,Social,HM,Power,FCz Gamma Power,Yaw range,0.5035,0.0121,24
+IndividualMode,Challenge,Social,HM,Power,FCz Gamma Power,Yaw std,0.5068,0.0115,24
+IndividualMode,Challenge,Social,HM,Power,FCz Gamma Power,Pos X range,0.4492,0.0276,24
+IndividualMode,Challenge,Social,HM,Power,FCz Gamma Power,Pos X std,0.4577,0.0245,24
+IndividualMode,Challenge,Social,HM,Power,Pz Theta Power,Yaw range,0.4786,0.018,24
+IndividualMode,Challenge,Social,HM,Power,Pz Theta Power,Yaw std,0.4709,0.0202,24
+IndividualMode,Challenge,Social,HM,Power,Pz Theta Power,Pos Y range,0.6417,0.0007,24
+IndividualMode,Challenge,Social,HM,Power,Pz Theta Power,Pos Y std,0.6435,0.0007,24
+IndividualMode,Challenge,Social,HM,Power,Pz Theta Power,Pos Z range,0.6835,0.0002,24
+IndividualMode,Challenge,Social,HM,Power,Pz Theta Power,Pos Z std,0.6819,0.0002,24
+IndividualMode,Challenge,Social,HM,Power,Pz Alpha Power,Yaw range,0.4845,0.0164,24
+IndividualMode,Challenge,Social,HM,Power,Pz Alpha Power,Yaw std,0.477,0.0184,24
+IndividualMode,Challenge,Social,HM,Power,Pz Alpha Power,Pos Y range,0.6682,0.0004,24
+IndividualMode,Challenge,Social,HM,Power,Pz Alpha Power,Pos Y std,0.6697,0.0003,24
+IndividualMode,Challenge,Social,HM,Power,Pz Alpha Power,Pos Z range,0.7108,0.0001,24
+IndividualMode,Challenge,Social,HM,Power,Pz Alpha Power,Pos Z std,0.7091,0.0001,24
+IndividualMode,Challenge,Social,HM,Power,Pz Beta Power,Yaw range,0.5093,0.011,24
+IndividualMode,Challenge,Social,HM,Power,Pz Beta Power,Yaw std,0.5048,0.0119,24
+IndividualMode,Challenge,Social,HM,Power,Pz Beta Power,Pos Y range,0.6501,0.0006,24
+IndividualMode,Challenge,Social,HM,Power,Pz Beta Power,Pos Y std,0.6503,0.0006,24
+IndividualMode,Challenge,Social,HM,Power,Pz Beta Power,Pos Z range,0.7041,0.0001,24
+IndividualMode,Challenge,Social,HM,Power,Pz Beta Power,Pos Z std,0.7055,0.0001,24
+IndividualMode,Challenge,Social,HM,Power,Pz Gamma Power,Yaw range,0.5194,0.0093,24
+IndividualMode,Challenge,Social,HM,Power,Pz Gamma Power,Yaw std,0.5145,0.0101,24
+IndividualMode,Challenge,Social,HM,Power,Pz Gamma Power,Pos Y range,0.6357,0.0008,24
+IndividualMode,Challenge,Social,HM,Power,Pz Gamma Power,Pos Y std,0.6361,0.0008,24
+IndividualMode,Challenge,Social,HM,Power,Pz Gamma Power,Pos Z range,0.6906,0.0002,24
+IndividualMode,Challenge,Social,HM,Power,Pz Gamma Power,Pos Z std,0.6891,0.0002,24

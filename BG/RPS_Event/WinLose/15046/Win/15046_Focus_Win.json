@@ -1,0 +1,515 @@
+{
+    "EyeFocusData": [
+        {
+            "Timestamp": "2024-08-31T13:09:59.6135900+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.8, 3.8)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.6357070+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.8, 3.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.6578030+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.4, 0.7, 3.8)",
+            "FocusNormal": "(1.0, 0.1, 0.2)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.6795630+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.4, 0.7, 3.8)",
+            "FocusNormal": "(1.0, 0.1, 0.2)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.7035220+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.4, 0.7, 3.8)",
+            "FocusNormal": "(1.0, 0.1, 0.2)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.7281590+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.8, 3.4)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.7513010+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.4, 0.7, 3.8)",
+            "FocusNormal": "(1.0, 0.1, 0.2)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.7521130+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.4, 0.7, 3.8)",
+            "FocusNormal": "(1.0, 0.1, 0.2)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.7749830+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.4, 0.7, 3.8)",
+            "FocusNormal": "(1.0, 0.1, 0.2)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.7995620+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.8217000+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.8444070+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.8670550+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.8894640+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.9119340+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.0)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.9125940+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.0)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.9336790+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.4, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.9554040+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.4, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:09:59.9786200+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.4, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:00.0015400+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.4, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:00.0234670+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.3, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:00.0459140+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.3, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:00.0683840+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.3, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:00.0692380+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.3, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:00.0911040+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.3, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:00.1135310+08:00",
+            "DataID": "15046",
+            "FocusName": "RightTable",
+            "FocusPoint": "(-0.9, 0.3, 2.9)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:00.1369410+08:00",
+            "DataID": "15046",
+            "FocusName": "RightBuildArea",
+            "FocusPoint": "(-0.5, 0.3, 3.0)",
+            "FocusNormal": "(0.0, 1.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:00.1591570+08:00",
+            "DataID": "15046",
+            "FocusName": "RightTable",
+            "FocusPoint": "(0.0, 0.3, 3.0)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:01.5951480+08:00",
+            "DataID": "15046",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.5)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:01.6166570+08:00",
+            "DataID": "15046",
+            "FocusName": "XiaoXingHead",
+            "FocusPoint": "(1.3, 0.6, 3.6)",
+            "FocusNormal": "(0.0, -0.1, 1.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.3727520+08:00",
+            "DataID": "15046",
+            "FocusName": "TeacherHead",
+            "FocusPoint": "(-0.8, 0.9, 1.3)",
+            "FocusNormal": "(0.8, -0.2, 0.6)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.6356860+08:00",
+            "DataID": "15046",
+            "FocusName": "TruckTime",
+            "FocusPoint": "(-1.6, 0.8, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.6575790+08:00",
+            "DataID": "15046",
+            "FocusName": "TruckTime",
+            "FocusPoint": "(-1.6, 0.8, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.6864030+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.8, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.7061500+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.8, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.7069380+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.8, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.7283940+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.7509850+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.8, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.7727280+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.7962760+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.8203280+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.8, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.8471860+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.8702330+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.8710830+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 2.6)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.8949630+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.7, 2.5)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.9182980+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 2.8)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.9411550+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.2)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.9643270+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.2)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.9869810+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.2)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:02.9878220+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.2)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.0093180+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.2)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.0320150+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.2)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.0554400+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.2)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.0760460+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.0993620+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.1219600+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.1444420+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.1675550+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.5, 3.1)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.1915680+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.1925100+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.2155870+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.5, 0.6, 3.7)",
+            "FocusNormal": "(0.9, 0.0, -0.4)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.2358630+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.2589780+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.4)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.2839300+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.4)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.3075850+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.3321310+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.3332430+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.3)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.3593300+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.6, 3.4)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.3848140+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.5, 0.6, 3.8)",
+            "FocusNormal": "(0.9, 0.0, -0.4)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.4063170+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.5, 0.6, 3.8)",
+            "FocusNormal": "(0.9, 0.0, -0.4)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.4072300+08:00",
+            "DataID": "15046",
+            "FocusName": "RedHead",
+            "FocusPoint": "(-0.5, 0.6, 3.8)",
+            "FocusNormal": "(0.9, 0.0, -0.4)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.4529060+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.4, 3.8)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        },
+        {
+            "Timestamp": "2024-08-31T13:10:03.4538110+08:00",
+            "DataID": "15046",
+            "FocusName": "BookCase",
+            "FocusPoint": "(-1.5, 0.4, 3.8)",
+            "FocusNormal": "(1.0, 0.0, 0.0)"
+        }
+    ]
+}

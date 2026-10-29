@@ -1,0 +1,4 @@
+Level,Comparison,Category,Feature_X (X: Monetary),Feature_Y (Y: Social),r_value,p_value,N
+Primary,Social_vs_Monetary,Latency,Oz Max Latency,FC3 Max Latency,0.4066,0.0437,25
+Primary,Social_vs_Monetary,Latency,Oz Min Latency,Pz Min Latency,0.41,0.0418,25
+Primary,Social_vs_Monetary,Latency,Oz Max Latency,Oz Max Latency,0.4503,0.0239,25

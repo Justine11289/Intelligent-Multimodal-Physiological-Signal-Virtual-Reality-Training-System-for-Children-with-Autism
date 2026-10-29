@@ -1,0 +1,74 @@
+{
+    "PicoLeftRightEyeData": [
+        {
+            "Timestamp": "2025-05-10T12:00:21.9795830+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.605057567358017,
+            "Eye_Y": 0.8345870077610016
+        },
+        {
+            "Timestamp": "2025-05-10T12:00:22.0265230+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.6152796745300293,
+            "Eye_Y": 0.821076512336731
+        },
+        {
+            "Timestamp": "2025-05-10T12:00:22.0563930+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.6147225797176361,
+            "Eye_Y": 0.8188013434410095
+        },
+        {
+            "Timestamp": "2025-05-10T12:00:22.0803710+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.6177331805229187,
+            "Eye_Y": 0.8079516887664795
+        },
+        {
+            "Timestamp": "2025-05-10T12:00:22.1798680+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.6241388618946075,
+            "Eye_Y": 0.7988288402557373
+        },
+        {
+            "Timestamp": "2025-05-10T12:00:22.2244170+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.6258198618888855,
+            "Eye_Y": 0.7967972159385681
+        },
+        {
+            "Timestamp": "2025-05-10T12:00:22.2913270+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.6285351514816284,
+            "Eye_Y": 0.7958902716636658
+        },
+        {
+            "Timestamp": "2025-05-10T12:00:22.3140880+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.628942996263504,
+            "Eye_Y": 0.7976550161838531
+        },
+        {
+            "Timestamp": "2025-05-10T12:00:22.3906680+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.6385137438774109,
+            "Eye_Y": 0.7994225025177002
+        },
+        {
+            "Timestamp": "2025-05-10T12:00:22.4386540+08:00",
+            "LeftEyeOpenness": 1.0,
+            "RightEyeOpenness": 0.0,
+            "Eye_X": 0.6706060767173767,
+            "Eye_Y": 0.8275433778762817
+        }
+    ]
+}
